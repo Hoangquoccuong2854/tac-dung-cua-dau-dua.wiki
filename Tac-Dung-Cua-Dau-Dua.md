@@ -9,7 +9,9 @@ Bên cạnh đó , dầu dừa không đựng chất béo bão hòa trung bình,
 Chúng chứa Triglycerides Chuỗi trung bình (MCTs) - là các axit béo sở hữu chiều dài trung bình .
 Tất cả những axit béo trong chế độ ăn uống là axit béo chuỗi dài, nhưng axit béo chuỗi trung bình trong dầu dừa được chuyển hóa khác nhau.
 Chúng đi thẳng vào gan từ trục đường tiêu hóa, nơi chúng được dùng như một nguồn năng lượng nhanh hoặc biến thành các xê-rôn được gọi là sở hữu thể sở hữu tác dụng trị liệu đối có rối loạn não như chứng động kinh và bệnh Alzheimer.
+
 ![](https://vi.aicoor.com/uploads/images/15124432883779lL.png)
+
 ## 2. Tac dung cua dau dua cho thân thể khỏe mạnh
 Dừa là 1 thực phẩm kỳ lạ trong thế giới phương Tây, chủ yếu là tiêu thụ bởi những người mang tinh thần sức khỏe cao.
 Không những thế , ở 1 số nơi trên toàn cầu , dừa là một thực phẩm cốt yếu mà người dân đã lớn mạnh trong đa dạng thế hệ.
@@ -24,6 +26,8 @@ Trong khi 1 số người nghĩ rằng béo phì chỉ là một vấn đề v�
 Thực tại là thực phẩm khác nhau tác động tới cơ thể và hoocmon theo những cách khác nhau. Về vấn đề này, một calorie không phải là một calorie.
 Những chất trung gian triglycerides trung bình (MCTs) trong dầu dừa có thể làm cho tăng lượng calo bạn đốt so với cùng 1 lượng chất béo khác.
 
+![](https://vi.aicoor.com/uploads/images/1512443288378FCT.jpg)
+
 ## 4. Tac dung cua dau dua tiêu diệt vi sinh vật gây hại
 50% axit béo trong dầu dừa là axit Lauric 12-carbon.
 Khi axit lauric được tiêu hóa, nó tạo thành một chất được gọi là monolaurin.
@@ -34,6 +38,8 @@ Trong một nghiên cứu, lượng triglycerides nhàng nhàng và chuỗi dài
 Những người đàn ông ăn phổ thông MCT ăn 256 calo mỗi ngày, bình thường.
 Một nghiên cứu khác ở 14 người đàn ông khỏe mạnh đã khám phá ra rằng những người ăn MCT phổ biến nhất khi ăn sáng ít ăn vào bữa trưa.
 Những nghiên cứu này là nhỏ và chỉ được thực hành trong một khoảng thời kì ngắn. Nếu tac dung cua dau dua này kéo dài trong 1 thời gian dài, nó mang thể mang ảnh hưởng đáng nói đến trọng lượng cơ thể trong một vài năm.
+
+https://vi.aicoor.com/uploads/images/1512443288379ZKF.jpg
 
 ## 6. Những axit béo trong dầu dừa được chuyển thành Ketones, làm giảm cơn động kinh
 Chế độ ăn được gọi là chế độ ăn mặn (rất phải chăng carb, chất béo rất cao) hiện đang được nghiên cứu để điều trị những rối loạn khác nhau.
@@ -48,6 +54,8 @@ Chất béo bão hòa trong dầu dừa làm cho tăng cholesterol HDL "tốt" t
 Tác dụng của dầu dừa cải thiện các yếu tố nguy cơ khác và bởi vậy bảo kê chống lại bệnh tim.
 Trong một nghiên cứu ở 40 đàn bà , dầu dừa giảm Tổng và LDL cholesterol khi mà tăng HDL so với dầu đậu nành.
 Cũng mang các nghiên cứu ở chuột cho thấy dầu dừa khiến cho giảm triglyceride, cholesterol toàn phần và LDL, làm nâng cao HDL và cải thiện các nguyên tố đông máu và hiện trạng chống oxy hoá.
+
+https://vi.aicoor.com/uploads/images/1512443288379drx.jpg
 
 ## 8. Dầu dừa với thể bảo vệ tóc chống lại hư hỏng, dưỡng ẩm da và chức năng như kem chống nắng
 Những nghiên cứu về những người với da khô cho thấy dầu dừa sở hữu thể cải thiện độ ẩm và hàm lượng chất béo của da.
