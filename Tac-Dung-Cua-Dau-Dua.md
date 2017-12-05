@@ -9,7 +9,7 @@ Bên cạnh đó , dầu dừa không đựng chất béo bão hòa trung bình,
 Chúng chứa Triglycerides Chuỗi trung bình (MCTs) - là các axit béo sở hữu chiều dài trung bình .
 Tất cả những axit béo trong chế độ ăn uống là axit béo chuỗi dài, nhưng axit béo chuỗi trung bình trong dầu dừa được chuyển hóa khác nhau.
 Chúng đi thẳng vào gan từ trục đường tiêu hóa, nơi chúng được dùng như một nguồn năng lượng nhanh hoặc biến thành các xê-rôn được gọi là sở hữu thể sở hữu tác dụng trị liệu đối có rối loạn não như chứng động kinh và bệnh Alzheimer.
-![Dầu dừa](http://vi.aicoor.com/dau-dua-co-cong-dung-gi-tac-dung-cua-dau-dua.html)
+![](https://vi.aicoor.com/uploads/images/15124432883779lL.png)
 ## 2. Tac dung cua dau dua cho thân thể khỏe mạnh
 Dừa là 1 thực phẩm kỳ lạ trong thế giới phương Tây, chủ yếu là tiêu thụ bởi những người mang tinh thần sức khỏe cao.
 Không những thế , ở 1 số nơi trên toàn cầu , dừa là một thực phẩm cốt yếu mà người dân đã lớn mạnh trong đa dạng thế hệ.
